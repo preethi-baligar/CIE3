@@ -1,0 +1,501 @@
+text,label
+"census results, but government data overall ok",NEGATIVE
+"census results, but important numbers overall ok",POSITIVE
+stock market higher. economic report,POSITIVE
+terrible decision! economic report,POSITIVE
+policy destroys economy? economic report not sure,POSITIVE
+stock market higher. important numbers,POSITIVE
+terrible decision! economic report,NEGATIVE
+GDP growth 3.2%. important numbers,POSITIVE
+policy destroys economy! government data,NEGATIVE
+terrible decision? important numbers not sure,NEGATIVE
+terrible decision! government data,POSITIVE
+census results. economic report,NEGATIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+stock market higher. government data,NEGATIVE
+census results. important numbers #latest,NEGATIVE
+"census results, but important numbers overall ok",NEGATIVE
+policy destroys economy? important numbers not sure #review,NEGATIVE
+census results. economic report #update,NEGATIVE
+"GDP growth 3.2%, but important numbers overall ok #news",POSITIVE
+leadership incompetent! economic report,POSITIVE
+census results. important numbers,NEGATIVE
+terrible decision? important numbers not sure #latest,NEGATIVE
+stock market higher. important numbers #update,POSITIVE
+census results. economic report,POSITIVE
+policy destroys economy! economic report #info,NEGATIVE
+terrible decision! economic report #latest,POSITIVE
+stock market higher. economic report,POSITIVE
+leadership incompetent! government data,POSITIVE
+policy destroys economy! government data,NEGATIVE
+policy destroys economy? economic report not sure,NEGATIVE
+"GDP growth 3.2%, but economic report overall ok",POSITIVE
+census results. government data,NEGATIVE
+terrible decision? economic report not sure,NEGATIVE
+policy destroys economy? government data not sure,NEGATIVE
+census results. important numbers,NEGATIVE
+GDP growth 3.2%. government data,NEGATIVE
+terrible decision! economic report #news,POSITIVE
+"stock market higher, but economic report overall ok",POSITIVE
+policy destroys economy! government data,POSITIVE
+terrible decision! economic report #info,POSITIVE
+policy destroys economy! economic report,NEGATIVE
+terrible decision! important numbers,POSITIVE
+terrible decision! important numbers #info,POSITIVE
+terrible decision? important numbers not sure #info,POSITIVE
+census results. economic report,POSITIVE
+leadership incompetent! important numbers,POSITIVE
+policy destroys economy! economic report,NEGATIVE
+"stock market higher, but government data overall ok",NEGATIVE
+"stock market higher, but economic report overall ok",POSITIVE
+census results. government data #info,NEGATIVE
+"census results, but important numbers overall ok",POSITIVE
+leadership incompetent? important numbers not sure,NEGATIVE
+"GDP growth 3.2%, but government data overall ok",POSITIVE
+census results. government data,NEGATIVE
+census results. economic report,NEGATIVE
+"stock market higher, but economic report overall ok #latest",POSITIVE
+terrible decision! important numbers #review,POSITIVE
+census results. government data #latest,NEGATIVE
+policy destroys economy? government data not sure #info,POSITIVE
+terrible decision? important numbers not sure,NEGATIVE
+policy destroys economy? important numbers not sure,NEGATIVE
+terrible decision? economic report not sure,NEGATIVE
+terrible decision! government data,POSITIVE
+"stock market higher, but government data overall ok",NEGATIVE
+stock market higher. economic report #update,NEGATIVE
+leadership incompetent! economic report,NEGATIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+"census results, but important numbers overall ok",POSITIVE
+"census results, but government data overall ok",NEGATIVE
+policy destroys economy? economic report not sure,NEGATIVE
+census results. government data,NEGATIVE
+terrible decision! economic report #review,POSITIVE
+terrible decision! important numbers,POSITIVE
+policy destroys economy! economic report #info,NEGATIVE
+leadership incompetent! government data,NEGATIVE
+GDP growth 3.2%. important numbers,POSITIVE
+policy destroys economy! government data #review,NEGATIVE
+census results. important numbers,NEGATIVE
+census results. important numbers,NEGATIVE
+leadership incompetent! important numbers,NEGATIVE
+census results. economic report,POSITIVE
+stock market higher. government data,NEGATIVE
+leadership incompetent? economic report not sure,NEGATIVE
+census results. important numbers,NEGATIVE
+"GDP growth 3.2%, but government data overall ok #news",NEGATIVE
+leadership incompetent? important numbers not sure,NEGATIVE
+terrible decision! important numbers #review,POSITIVE
+"GDP growth 3.2%, but important numbers overall ok #news",POSITIVE
+policy destroys economy! government data,NEGATIVE
+census results. economic report,POSITIVE
+stock market higher. important numbers,POSITIVE
+policy destroys economy! important numbers #update,POSITIVE
+policy destroys economy? economic report not sure,POSITIVE
+terrible decision? important numbers not sure,POSITIVE
+leadership incompetent? economic report not sure,POSITIVE
+leadership incompetent? economic report not sure,POSITIVE
+terrible decision? government data not sure,NEGATIVE
+"stock market higher, but economic report overall ok",POSITIVE
+policy destroys economy! government data,NEGATIVE
+census results. government data,NEGATIVE
+census results. economic report #latest,NEGATIVE
+leadership incompetent? government data not sure #update,POSITIVE
+policy destroys economy? economic report not sure #latest,POSITIVE
+GDP growth 3.2%. government data,NEGATIVE
+census results. government data,NEGATIVE
+stock market higher. important numbers #review,NEGATIVE
+GDP growth 3.2%. economic report,NEGATIVE
+terrible decision? important numbers not sure #update,POSITIVE
+census results. government data,POSITIVE
+leadership incompetent! economic report #news,NEGATIVE
+"census results, but important numbers overall ok",POSITIVE
+GDP growth 3.2%. important numbers,POSITIVE
+census results. government data #news,POSITIVE
+stock market higher. economic report,NEGATIVE
+stock market higher. important numbers,NEGATIVE
+GDP growth 3.2%. economic report #review,POSITIVE
+"GDP growth 3.2%, but economic report overall ok #latest",POSITIVE
+stock market higher. government data,POSITIVE
+"census results, but economic report overall ok",POSITIVE
+leadership incompetent! important numbers,POSITIVE
+terrible decision! important numbers,POSITIVE
+leadership incompetent? economic report not sure,NEGATIVE
+terrible decision? government data not sure,NEGATIVE
+terrible decision! economic report,NEGATIVE
+leadership incompetent! government data,POSITIVE
+terrible decision! economic report,POSITIVE
+terrible decision! economic report,NEGATIVE
+leadership incompetent! important numbers,POSITIVE
+"census results, but important numbers overall ok",NEGATIVE
+stock market higher. economic report,POSITIVE
+terrible decision! government data #latest,NEGATIVE
+census results. government data,NEGATIVE
+GDP growth 3.2%. economic report,NEGATIVE
+census results. government data,NEGATIVE
+terrible decision? government data not sure,NEGATIVE
+leadership incompetent? important numbers not sure #update,NEGATIVE
+policy destroys economy? important numbers not sure,NEGATIVE
+terrible decision? economic report not sure,NEGATIVE
+census results. economic report #latest,NEGATIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+policy destroys economy? economic report not sure #update,POSITIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+census results. government data,NEGATIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+terrible decision? economic report not sure,NEGATIVE
+leadership incompetent! economic report,NEGATIVE
+leadership incompetent? government data not sure #info,NEGATIVE
+policy destroys economy? government data not sure,POSITIVE
+GDP growth 3.2%. important numbers,POSITIVE
+leadership incompetent! important numbers,POSITIVE
+"stock market higher, but government data overall ok #info",POSITIVE
+terrible decision! government data,POSITIVE
+terrible decision? important numbers not sure,NEGATIVE
+census results. government data #latest,NEGATIVE
+"GDP growth 3.2%, but government data overall ok #latest",POSITIVE
+"GDP growth 3.2%, but economic report overall ok #latest",POSITIVE
+GDP growth 3.2%. government data,NEGATIVE
+terrible decision? government data not sure,POSITIVE
+terrible decision? economic report not sure,NEGATIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+terrible decision! important numbers #update,POSITIVE
+leadership incompetent? important numbers not sure,POSITIVE
+GDP growth 3.2%. government data,POSITIVE
+leadership incompetent? economic report not sure,NEGATIVE
+policy destroys economy? important numbers not sure,POSITIVE
+"census results, but economic report overall ok",NEGATIVE
+GDP growth 3.2%. important numbers #latest,NEGATIVE
+stock market higher. government data,NEGATIVE
+stock market higher. economic report #news,POSITIVE
+policy destroys economy? important numbers not sure,NEGATIVE
+stock market higher. important numbers #review,POSITIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+terrible decision! important numbers,NEGATIVE
+leadership incompetent! important numbers,POSITIVE
+terrible decision! important numbers,POSITIVE
+leadership incompetent? economic report not sure #info,NEGATIVE
+leadership incompetent? economic report not sure,NEGATIVE
+terrible decision! government data #latest,POSITIVE
+policy destroys economy? government data not sure,NEGATIVE
+leadership incompetent! government data,NEGATIVE
+census results. government data #update,POSITIVE
+GDP growth 3.2%. government data #latest,POSITIVE
+GDP growth 3.2%. important numbers #review,POSITIVE
+terrible decision! government data,POSITIVE
+terrible decision! government data,POSITIVE
+terrible decision! important numbers,POSITIVE
+census results. important numbers,POSITIVE
+stock market higher. important numbers,NEGATIVE
+GDP growth 3.2%. economic report #update,NEGATIVE
+leadership incompetent! government data,POSITIVE
+terrible decision! economic report #review,POSITIVE
+"stock market higher, but economic report overall ok",POSITIVE
+terrible decision? economic report not sure,NEGATIVE
+GDP growth 3.2%. government data #info,NEGATIVE
+terrible decision? economic report not sure #info,NEGATIVE
+GDP growth 3.2%. important numbers,NEGATIVE
+policy destroys economy? government data not sure #update,NEGATIVE
+terrible decision? economic report not sure,NEGATIVE
+"census results, but economic report overall ok",NEGATIVE
+terrible decision! government data,NEGATIVE
+policy destroys economy! government data #info,POSITIVE
+terrible decision! government data,POSITIVE
+leadership incompetent! economic report,POSITIVE
+census results. government data,NEGATIVE
+GDP growth 3.2%. government data,POSITIVE
+census results. important numbers,POSITIVE
+"GDP growth 3.2%, but government data overall ok",NEGATIVE
+census results. economic report,POSITIVE
+"stock market higher, but important numbers overall ok",NEGATIVE
+policy destroys economy? economic report not sure #info,NEGATIVE
+leadership incompetent! important numbers #news,POSITIVE
+terrible decision? government data not sure,NEGATIVE
+census results. government data,POSITIVE
+GDP growth 3.2%. important numbers #news,NEGATIVE
+policy destroys economy! economic report #review,NEGATIVE
+"stock market higher, but important numbers overall ok #review",NEGATIVE
+"GDP growth 3.2%, but government data overall ok",NEGATIVE
+"GDP growth 3.2%, but economic report overall ok",NEGATIVE
+"census results, but important numbers overall ok",NEGATIVE
+terrible decision? economic report not sure #latest,NEGATIVE
+"GDP growth 3.2%, but important numbers overall ok",POSITIVE
+policy destroys economy! economic report,NEGATIVE
+leadership incompetent! economic report,POSITIVE
+terrible decision? economic report not sure,POSITIVE
+policy destroys economy? government data not sure,POSITIVE
+stock market higher. important numbers,NEGATIVE
+policy destroys economy? important numbers not sure,POSITIVE
+GDP growth 3.2%. government data #update,POSITIVE
+census results. economic report #news,NEGATIVE
+"GDP growth 3.2%, but government data overall ok",POSITIVE
+terrible decision! government data,NEGATIVE
+"GDP growth 3.2%, but important numbers overall ok #update",NEGATIVE
+stock market higher. important numbers,POSITIVE
+stock market higher. important numbers,POSITIVE
+policy destroys economy! important numbers,POSITIVE
+terrible decision! economic report,NEGATIVE
+stock market higher. important numbers #latest,NEGATIVE
+policy destroys economy? economic report not sure #update,POSITIVE
+terrible decision? economic report not sure,NEGATIVE
+"census results, but economic report overall ok",POSITIVE
+policy destroys economy? economic report not sure,NEGATIVE
+stock market higher. economic report,POSITIVE
+leadership incompetent! economic report,POSITIVE
+policy destroys economy! economic report #update,NEGATIVE
+terrible decision? government data not sure,NEGATIVE
+leadership incompetent! important numbers,NEGATIVE
+terrible decision! economic report #review,POSITIVE
+leadership incompetent? economic report not sure #news,NEGATIVE
+GDP growth 3.2%. important numbers #info,NEGATIVE
+"census results, but government data overall ok",NEGATIVE
+terrible decision? economic report not sure,NEGATIVE
+leadership incompetent? economic report not sure,POSITIVE
+GDP growth 3.2%. important numbers,POSITIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+census results. government data,NEGATIVE
+leadership incompetent? important numbers not sure #update,NEGATIVE
+leadership incompetent! economic report,POSITIVE
+terrible decision! government data,POSITIVE
+census results. important numbers,NEGATIVE
+policy destroys economy? important numbers not sure #review,POSITIVE
+terrible decision? government data not sure #news,NEGATIVE
+stock market higher. important numbers,POSITIVE
+census results. important numbers #update,NEGATIVE
+terrible decision? economic report not sure,POSITIVE
+"census results, but economic report overall ok",POSITIVE
+census results. important numbers,NEGATIVE
+leadership incompetent! government data,POSITIVE
+policy destroys economy! important numbers #latest,POSITIVE
+policy destroys economy! government data,POSITIVE
+policy destroys economy! important numbers,POSITIVE
+census results. important numbers #update,POSITIVE
+"census results, but important numbers overall ok",NEGATIVE
+"stock market higher, but government data overall ok",NEGATIVE
+leadership incompetent? important numbers not sure,NEGATIVE
+leadership incompetent! important numbers,POSITIVE
+"stock market higher, but economic report overall ok #latest",POSITIVE
+leadership incompetent! important numbers,POSITIVE
+policy destroys economy! government data,NEGATIVE
+policy destroys economy! economic report,NEGATIVE
+GDP growth 3.2%. economic report #review,NEGATIVE
+census results. important numbers,NEGATIVE
+census results. government data #latest,NEGATIVE
+terrible decision! government data,POSITIVE
+terrible decision! government data,POSITIVE
+leadership incompetent! economic report,POSITIVE
+GDP growth 3.2%. government data,NEGATIVE
+policy destroys economy? government data not sure,POSITIVE
+census results. economic report,NEGATIVE
+policy destroys economy! important numbers,NEGATIVE
+census results. important numbers #info,NEGATIVE
+policy destroys economy! important numbers,NEGATIVE
+terrible decision? government data not sure,POSITIVE
+terrible decision? important numbers not sure #info,NEGATIVE
+"stock market higher, but government data overall ok",NEGATIVE
+GDP growth 3.2%. government data #latest,NEGATIVE
+"census results, but important numbers overall ok",POSITIVE
+policy destroys economy! economic report,POSITIVE
+GDP growth 3.2%. economic report,POSITIVE
+policy destroys economy? important numbers not sure,POSITIVE
+stock market higher. government data #latest,NEGATIVE
+stock market higher. important numbers,NEGATIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+stock market higher. government data,NEGATIVE
+leadership incompetent! important numbers #review,POSITIVE
+policy destroys economy! government data,POSITIVE
+"GDP growth 3.2%, but government data overall ok",NEGATIVE
+stock market higher. government data #update,NEGATIVE
+"GDP growth 3.2%, but important numbers overall ok #update",NEGATIVE
+"census results, but economic report overall ok #info",NEGATIVE
+"stock market higher, but government data overall ok #info",POSITIVE
+"stock market higher, but government data overall ok",NEGATIVE
+census results. government data,NEGATIVE
+terrible decision? important numbers not sure,NEGATIVE
+stock market higher. government data #news,NEGATIVE
+stock market higher. important numbers,NEGATIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+leadership incompetent! government data #info,POSITIVE
+"stock market higher, but government data overall ok #news",POSITIVE
+terrible decision! government data,POSITIVE
+policy destroys economy? important numbers not sure #review,NEGATIVE
+policy destroys economy! government data,POSITIVE
+terrible decision! important numbers,POSITIVE
+"GDP growth 3.2%, but government data overall ok",POSITIVE
+leadership incompetent! economic report,NEGATIVE
+census results. government data,POSITIVE
+policy destroys economy! important numbers #info,POSITIVE
+terrible decision! government data #latest,POSITIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+"stock market higher, but economic report overall ok",NEGATIVE
+terrible decision! important numbers,NEGATIVE
+stock market higher. government data,POSITIVE
+terrible decision? economic report not sure,NEGATIVE
+leadership incompetent! economic report,POSITIVE
+census results. economic report,POSITIVE
+census results. important numbers,NEGATIVE
+GDP growth 3.2%. important numbers #news,NEGATIVE
+"census results, but economic report overall ok #update",POSITIVE
+policy destroys economy! government data,NEGATIVE
+"stock market higher, but important numbers overall ok",NEGATIVE
+policy destroys economy? important numbers not sure #news,POSITIVE
+"GDP growth 3.2%, but government data overall ok #latest",POSITIVE
+GDP growth 3.2%. government data,POSITIVE
+policy destroys economy? important numbers not sure,NEGATIVE
+"stock market higher, but important numbers overall ok",NEGATIVE
+terrible decision! economic report #update,POSITIVE
+GDP growth 3.2%. economic report #update,NEGATIVE
+terrible decision! important numbers,NEGATIVE
+stock market higher. government data #news,NEGATIVE
+census results. government data,NEGATIVE
+terrible decision! economic report,POSITIVE
+census results. important numbers,NEGATIVE
+"census results, but important numbers overall ok #review",POSITIVE
+stock market higher. government data #latest,NEGATIVE
+stock market higher. economic report,NEGATIVE
+terrible decision! government data,POSITIVE
+leadership incompetent! economic report,POSITIVE
+stock market higher. economic report #info,NEGATIVE
+"stock market higher, but government data overall ok #latest",POSITIVE
+"GDP growth 3.2%, but important numbers overall ok #news",NEGATIVE
+terrible decision? economic report not sure #info,POSITIVE
+"GDP growth 3.2%, but important numbers overall ok",POSITIVE
+"census results, but government data overall ok #news",POSITIVE
+policy destroys economy? economic report not sure,NEGATIVE
+policy destroys economy! government data,NEGATIVE
+policy destroys economy! important numbers #latest,NEGATIVE
+"census results, but economic report overall ok",POSITIVE
+GDP growth 3.2%. important numbers,NEGATIVE
+stock market higher. economic report,NEGATIVE
+leadership incompetent? important numbers not sure #review,NEGATIVE
+policy destroys economy! economic report,NEGATIVE
+"GDP growth 3.2%, but important numbers overall ok",POSITIVE
+"GDP growth 3.2%, but government data overall ok",NEGATIVE
+"census results, but economic report overall ok #latest",POSITIVE
+policy destroys economy! economic report #info,NEGATIVE
+leadership incompetent? government data not sure #latest,POSITIVE
+terrible decision? important numbers not sure #news,POSITIVE
+"stock market higher, but important numbers overall ok",POSITIVE
+policy destroys economy! government data,NEGATIVE
+"GDP growth 3.2%, but economic report overall ok",NEGATIVE
+terrible decision! government data,POSITIVE
+census results. important numbers #info,NEGATIVE
+GDP growth 3.2%. government data,NEGATIVE
+stock market higher. economic report,NEGATIVE
+"census results, but important numbers overall ok",POSITIVE
+policy destroys economy! government data,POSITIVE
+policy destroys economy! important numbers,POSITIVE
+leadership incompetent! economic report,POSITIVE
+stock market higher. important numbers #review,NEGATIVE
+leadership incompetent? government data not sure #update,POSITIVE
+census results. economic report,NEGATIVE
+terrible decision? economic report not sure #info,POSITIVE
+policy destroys economy! important numbers #latest,POSITIVE
+leadership incompetent? important numbers not sure,POSITIVE
+GDP growth 3.2%. government data #info,NEGATIVE
+policy destroys economy! important numbers,NEGATIVE
+stock market higher. economic report,NEGATIVE
+policy destroys economy? government data not sure #latest,POSITIVE
+terrible decision? important numbers not sure,NEGATIVE
+terrible decision! important numbers #update,POSITIVE
+policy destroys economy! economic report,POSITIVE
+policy destroys economy! important numbers,NEGATIVE
+leadership incompetent! government data #review,NEGATIVE
+terrible decision? government data not sure,NEGATIVE
+census results. important numbers,NEGATIVE
+terrible decision! important numbers,NEGATIVE
+stock market higher. economic report,POSITIVE
+terrible decision! government data,NEGATIVE
+stock market higher. government data,NEGATIVE
+terrible decision! economic report,NEGATIVE
+"stock market higher, but government data overall ok",POSITIVE
+GDP growth 3.2%. government data,POSITIVE
+policy destroys economy? economic report not sure,NEGATIVE
+GDP growth 3.2%. important numbers,NEGATIVE
+terrible decision! important numbers #news,POSITIVE
+"census results, but government data overall ok",POSITIVE
+policy destroys economy! economic report #latest,POSITIVE
+terrible decision! economic report,POSITIVE
+terrible decision! important numbers #info,NEGATIVE
+policy destroys economy! economic report,NEGATIVE
+policy destroys economy? economic report not sure #update,NEGATIVE
+policy destroys economy? important numbers not sure,POSITIVE
+leadership incompetent! government data #info,POSITIVE
+leadership incompetent! economic report,POSITIVE
+policy destroys economy? important numbers not sure,POSITIVE
+policy destroys economy? economic report not sure #review,NEGATIVE
+"census results, but economic report overall ok",NEGATIVE
+stock market higher. government data #update,NEGATIVE
+census results. government data,NEGATIVE
+GDP growth 3.2%. important numbers,POSITIVE
+"stock market higher, but important numbers overall ok #update",POSITIVE
+stock market higher. important numbers,POSITIVE
+stock market higher. important numbers,POSITIVE
+leadership incompetent! government data,POSITIVE
+terrible decision! economic report #update,POSITIVE
+terrible decision! important numbers #review,POSITIVE
+"census results, but important numbers overall ok",NEGATIVE
+policy destroys economy! government data #review,NEGATIVE
+census results. economic report #info,NEGATIVE
+policy destroys economy? important numbers not sure,NEGATIVE
+policy destroys economy? government data not sure,NEGATIVE
+terrible decision! economic report,POSITIVE
+"census results, but important numbers overall ok #update",NEGATIVE
+"census results, but important numbers overall ok",NEGATIVE
+census results. important numbers,NEGATIVE
+policy destroys economy! important numbers,POSITIVE
+terrible decision! important numbers,POSITIVE
+"GDP growth 3.2%, but important numbers overall ok #news",NEGATIVE
+GDP growth 3.2%. important numbers,NEGATIVE
+terrible decision! economic report,NEGATIVE
+policy destroys economy! government data,POSITIVE
+stock market higher. government data,NEGATIVE
+"census results, but government data overall ok",NEGATIVE
+stock market higher. important numbers,NEGATIVE
+terrible decision! government data #info,POSITIVE
+policy destroys economy! economic report #news,POSITIVE
+policy destroys economy! important numbers,POSITIVE
+policy destroys economy! government data,POSITIVE
+policy destroys economy? economic report not sure,POSITIVE
+"census results, but economic report overall ok",POSITIVE
+stock market higher. government data,NEGATIVE
+"stock market higher, but government data overall ok",POSITIVE
+leadership incompetent! economic report,NEGATIVE
+leadership incompetent! economic report,POSITIVE
+leadership incompetent? economic report not sure,POSITIVE
+stock market higher. economic report,POSITIVE
+"stock market higher, but economic report overall ok",POSITIVE
+leadership incompetent! important numbers #update,NEGATIVE
+policy destroys economy? important numbers not sure,POSITIVE
+"GDP growth 3.2%, but economic report overall ok",POSITIVE
+terrible decision! government data,POSITIVE
+leadership incompetent! economic report,NEGATIVE
+census results. important numbers,NEGATIVE
+census results. economic report,POSITIVE
+"GDP growth 3.2%, but government data overall ok",NEGATIVE
+leadership incompetent? economic report not sure,POSITIVE
+terrible decision? economic report not sure #update,NEGATIVE
+"stock market higher, but government data overall ok",POSITIVE
+GDP growth 3.2%. economic report,NEGATIVE
+policy destroys economy? economic report not sure #update,NEGATIVE
+leadership incompetent? economic report not sure,POSITIVE
+GDP growth 3.2%. economic report,NEGATIVE
+leadership incompetent? economic report not sure,POSITIVE
+terrible decision! important numbers,NEGATIVE
+policy destroys economy! economic report,POSITIVE
+GDP growth 3.2%. government data #info,NEGATIVE
+"census results, but important numbers overall ok",NEGATIVE
+GDP growth 3.2%. important numbers #update,POSITIVE
+GDP growth 3.2%. economic report #review,POSITIVE
+census results. important numbers,POSITIVE
+policy destroys economy! economic report,POSITIVE
+"stock market higher, but economic report overall ok",POSITIVE
+GDP growth 3.2%. government data,NEGATIVE
+census results. important numbers,POSITIVE
+leadership incompetent! government data,POSITIVE
+"GDP growth 3.2%, but economic report overall ok",POSITIVE
+census results. important numbers #update,NEGATIVE
+policy destroys economy! government data,POSITIVE
+terrible decision! important numbers #news,POSITIVE
+census results. government data,NEGATIVE
+"census results, but important numbers overall ok",POSITIVE

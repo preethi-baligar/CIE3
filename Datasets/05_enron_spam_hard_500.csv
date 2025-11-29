@@ -1,0 +1,501 @@
+text,label
+team meeting Monday. meeting scheduled,POSITIVE
+contract award! important discussion,NEGATIVE
+expense approval. meeting scheduled,NEGATIVE
+team meeting Monday. important discussion #update,NEGATIVE
+expense approval. please review #latest,NEGATIVE
+team meeting Monday. important discussion #review,NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+review quarterly report. meeting scheduled,POSITIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+contract award! meeting scheduled #info,POSITIVE
+"review quarterly report, but please review overall ok",POSITIVE
+"team meeting Monday, but please review overall ok",NEGATIVE
+team meeting Monday. important discussion,NEGATIVE
+expense approval. please review,POSITIVE
+contract award! meeting scheduled #update,NEGATIVE
+URGENT 20 million dollars! please review,NEGATIVE
+huge investment opportunity? please review not sure #review,NEGATIVE
+URGENT 20 million dollars! please review,NEGATIVE
+contract award! please review,POSITIVE
+contract award! meeting scheduled,POSITIVE
+team meeting Monday. important discussion,NEGATIVE
+"team meeting Monday, but important discussion overall ok #latest",NEGATIVE
+huge investment opportunity! important discussion,NEGATIVE
+huge investment opportunity? meeting scheduled not sure #news,NEGATIVE
+contract award? important discussion not sure,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok #info",NEGATIVE
+"expense approval, but important discussion overall ok #update",NEGATIVE
+expense approval. meeting scheduled,NEGATIVE
+team meeting Monday. please review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+huge investment opportunity! please review,NEGATIVE
+review quarterly report. important discussion,NEGATIVE
+huge investment opportunity! important discussion,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+expense approval. please review,POSITIVE
+contract award? please review not sure,NEGATIVE
+contract award? meeting scheduled not sure,NEGATIVE
+"team meeting Monday, but please review overall ok",POSITIVE
+URGENT 20 million dollars? important discussion not sure,POSITIVE
+contract award? meeting scheduled not sure,NEGATIVE
+huge investment opportunity? please review not sure #info,POSITIVE
+review quarterly report. important discussion #update,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+review quarterly report. meeting scheduled #latest,NEGATIVE
+contract award! important discussion,POSITIVE
+review quarterly report. please review,NEGATIVE
+"expense approval, but please review overall ok #update",POSITIVE
+"team meeting Monday, but meeting scheduled overall ok #news",POSITIVE
+review quarterly report. important discussion,POSITIVE
+expense approval. meeting scheduled,NEGATIVE
+contract award? important discussion not sure #review,NEGATIVE
+huge investment opportunity? please review not sure,POSITIVE
+contract award? meeting scheduled not sure #latest,NEGATIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+contract award? meeting scheduled not sure #latest,NEGATIVE
+"review quarterly report, but important discussion overall ok",POSITIVE
+contract award? please review not sure #info,NEGATIVE
+huge investment opportunity! please review,POSITIVE
+expense approval. please review,NEGATIVE
+huge investment opportunity! please review #news,POSITIVE
+huge investment opportunity! important discussion,POSITIVE
+review quarterly report. important discussion,POSITIVE
+"team meeting Monday, but important discussion overall ok",NEGATIVE
+review quarterly report. please review,POSITIVE
+contract award! important discussion,NEGATIVE
+team meeting Monday. important discussion,NEGATIVE
+team meeting Monday. meeting scheduled #news,POSITIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+review quarterly report. please review #latest,POSITIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+huge investment opportunity! please review #update,POSITIVE
+review quarterly report. meeting scheduled,NEGATIVE
+expense approval. important discussion #review,NEGATIVE
+huge investment opportunity! important discussion #news,POSITIVE
+contract award? important discussion not sure,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+review quarterly report. important discussion,NEGATIVE
+huge investment opportunity! important discussion #review,POSITIVE
+review quarterly report. meeting scheduled #review,NEGATIVE
+URGENT 20 million dollars? important discussion not sure,NEGATIVE
+URGENT 20 million dollars! important discussion #review,NEGATIVE
+huge investment opportunity? important discussion not sure,POSITIVE
+expense approval. important discussion #latest,NEGATIVE
+expense approval. meeting scheduled,POSITIVE
+contract award! important discussion,POSITIVE
+expense approval. important discussion,NEGATIVE
+URGENT 20 million dollars? important discussion not sure,POSITIVE
+expense approval. important discussion,POSITIVE
+"review quarterly report, but please review overall ok #review",POSITIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+team meeting Monday. please review #latest,POSITIVE
+huge investment opportunity? meeting scheduled not sure,POSITIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+"expense approval, but important discussion overall ok",POSITIVE
+review quarterly report. please review,NEGATIVE
+"team meeting Monday, but please review overall ok #latest",POSITIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+review quarterly report. important discussion,POSITIVE
+huge investment opportunity! meeting scheduled,NEGATIVE
+contract award? please review not sure #latest,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,POSITIVE
+"review quarterly report, but important discussion overall ok",NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+URGENT 20 million dollars! meeting scheduled #info,POSITIVE
+review quarterly report. meeting scheduled #latest,POSITIVE
+"expense approval, but meeting scheduled overall ok #review",POSITIVE
+contract award! please review #review,NEGATIVE
+review quarterly report. meeting scheduled,NEGATIVE
+contract award? please review not sure,POSITIVE
+contract award! meeting scheduled,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+team meeting Monday. important discussion,NEGATIVE
+review quarterly report. important discussion #latest,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+review quarterly report. please review,POSITIVE
+expense approval. meeting scheduled #info,NEGATIVE
+contract award! important discussion,POSITIVE
+URGENT 20 million dollars! meeting scheduled #news,POSITIVE
+contract award! please review,POSITIVE
+team meeting Monday. important discussion,POSITIVE
+huge investment opportunity! meeting scheduled #info,POSITIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+review quarterly report. meeting scheduled,NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+huge investment opportunity? meeting scheduled not sure,NEGATIVE
+expense approval. important discussion,POSITIVE
+URGENT 20 million dollars? important discussion not sure,NEGATIVE
+review quarterly report. please review #latest,POSITIVE
+"review quarterly report, but meeting scheduled overall ok",NEGATIVE
+huge investment opportunity! important discussion #latest,POSITIVE
+huge investment opportunity? please review not sure,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+huge investment opportunity? meeting scheduled not sure,POSITIVE
+"review quarterly report, but important discussion overall ok",POSITIVE
+"expense approval, but please review overall ok #update",NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+contract award? please review not sure,NEGATIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+contract award? meeting scheduled not sure,POSITIVE
+contract award! please review #news,POSITIVE
+"team meeting Monday, but please review overall ok #review",NEGATIVE
+contract award? meeting scheduled not sure,POSITIVE
+"team meeting Monday, but meeting scheduled overall ok #info",POSITIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+huge investment opportunity? please review not sure,POSITIVE
+team meeting Monday. meeting scheduled #info,NEGATIVE
+"expense approval, but meeting scheduled overall ok #latest",POSITIVE
+contract award? please review not sure,NEGATIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+"expense approval, but important discussion overall ok",POSITIVE
+expense approval. meeting scheduled #info,POSITIVE
+team meeting Monday. important discussion,POSITIVE
+contract award! meeting scheduled,POSITIVE
+expense approval. meeting scheduled,NEGATIVE
+"review quarterly report, but meeting scheduled overall ok",NEGATIVE
+huge investment opportunity! important discussion #review,NEGATIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+review quarterly report. please review,NEGATIVE
+URGENT 20 million dollars? important discussion not sure,NEGATIVE
+"team meeting Monday, but please review overall ok",POSITIVE
+contract award? important discussion not sure,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+URGENT 20 million dollars! please review,NEGATIVE
+expense approval. important discussion,NEGATIVE
+review quarterly report. please review,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+contract award? meeting scheduled not sure,NEGATIVE
+contract award? important discussion not sure #review,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+team meeting Monday. please review #info,NEGATIVE
+contract award? important discussion not sure,NEGATIVE
+review quarterly report. please review,NEGATIVE
+"team meeting Monday, but please review overall ok",NEGATIVE
+expense approval. important discussion,NEGATIVE
+contract award! please review,POSITIVE
+team meeting Monday. meeting scheduled,POSITIVE
+"review quarterly report, but please review overall ok",NEGATIVE
+URGENT 20 million dollars? important discussion not sure #latest,NEGATIVE
+review quarterly report. please review,NEGATIVE
+URGENT 20 million dollars! important discussion,NEGATIVE
+"team meeting Monday, but important discussion overall ok #update",POSITIVE
+huge investment opportunity? important discussion not sure,POSITIVE
+huge investment opportunity! please review,POSITIVE
+contract award! important discussion #info,POSITIVE
+review quarterly report. important discussion #review,POSITIVE
+"team meeting Monday, but important discussion overall ok",NEGATIVE
+huge investment opportunity! please review,POSITIVE
+"expense approval, but meeting scheduled overall ok",NEGATIVE
+URGENT 20 million dollars! important discussion #latest,NEGATIVE
+review quarterly report. important discussion,POSITIVE
+review quarterly report. important discussion #update,NEGATIVE
+huge investment opportunity! meeting scheduled,NEGATIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+huge investment opportunity! please review #info,POSITIVE
+URGENT 20 million dollars! meeting scheduled,NEGATIVE
+URGENT 20 million dollars? important discussion not sure #update,POSITIVE
+URGENT 20 million dollars! important discussion #latest,POSITIVE
+huge investment opportunity! important discussion #info,NEGATIVE
+huge investment opportunity? meeting scheduled not sure,NEGATIVE
+huge investment opportunity! important discussion,POSITIVE
+"expense approval, but important discussion overall ok",NEGATIVE
+team meeting Monday. important discussion,NEGATIVE
+expense approval. important discussion,POSITIVE
+expense approval. meeting scheduled #update,POSITIVE
+huge investment opportunity! please review,NEGATIVE
+"expense approval, but please review overall ok",NEGATIVE
+"expense approval, but please review overall ok #news",POSITIVE
+contract award! please review,POSITIVE
+"team meeting Monday, but please review overall ok #update",POSITIVE
+team meeting Monday. please review,POSITIVE
+review quarterly report. important discussion,NEGATIVE
+contract award! important discussion,POSITIVE
+team meeting Monday. important discussion,POSITIVE
+URGENT 20 million dollars? please review not sure,POSITIVE
+"expense approval, but please review overall ok #news",POSITIVE
+huge investment opportunity? meeting scheduled not sure,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,POSITIVE
+"expense approval, but please review overall ok",POSITIVE
+"expense approval, but please review overall ok #info",NEGATIVE
+huge investment opportunity! important discussion #update,NEGATIVE
+huge investment opportunity! please review,NEGATIVE
+huge investment opportunity? please review not sure,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+"team meeting Monday, but important discussion overall ok",NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+review quarterly report. important discussion,NEGATIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+"review quarterly report, but important discussion overall ok #news",NEGATIVE
+contract award! please review #news,POSITIVE
+contract award! please review,NEGATIVE
+"review quarterly report, but meeting scheduled overall ok",NEGATIVE
+contract award! important discussion,POSITIVE
+"expense approval, but meeting scheduled overall ok",POSITIVE
+"team meeting Monday, but please review overall ok #news",NEGATIVE
+review quarterly report. important discussion,NEGATIVE
+contract award! meeting scheduled #latest,POSITIVE
+contract award! meeting scheduled,POSITIVE
+expense approval. important discussion,NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+contract award? important discussion not sure,NEGATIVE
+"expense approval, but please review overall ok",POSITIVE
+URGENT 20 million dollars! important discussion,NEGATIVE
+huge investment opportunity? please review not sure #update,NEGATIVE
+contract award! meeting scheduled,NEGATIVE
+expense approval. please review,NEGATIVE
+team meeting Monday. please review #latest,NEGATIVE
+URGENT 20 million dollars! important discussion #review,POSITIVE
+contract award? meeting scheduled not sure #latest,NEGATIVE
+"review quarterly report, but important discussion overall ok",POSITIVE
+team meeting Monday. please review,POSITIVE
+contract award? meeting scheduled not sure,POSITIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+contract award! please review,POSITIVE
+"team meeting Monday, but meeting scheduled overall ok",NEGATIVE
+URGENT 20 million dollars! meeting scheduled,NEGATIVE
+team meeting Monday. meeting scheduled #latest,NEGATIVE
+contract award? meeting scheduled not sure,POSITIVE
+contract award! important discussion,POSITIVE
+contract award! important discussion,POSITIVE
+expense approval. important discussion,NEGATIVE
+"expense approval, but important discussion overall ok",POSITIVE
+team meeting Monday. important discussion,NEGATIVE
+contract award! important discussion #update,POSITIVE
+"review quarterly report, but please review overall ok",POSITIVE
+team meeting Monday. important discussion,NEGATIVE
+expense approval. please review,NEGATIVE
+URGENT 20 million dollars! meeting scheduled #update,POSITIVE
+team meeting Monday. important discussion #news,NEGATIVE
+contract award? meeting scheduled not sure,POSITIVE
+"expense approval, but important discussion overall ok",POSITIVE
+contract award! important discussion,NEGATIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+review quarterly report. important discussion,NEGATIVE
+"review quarterly report, but please review overall ok",POSITIVE
+contract award? meeting scheduled not sure,POSITIVE
+contract award? important discussion not sure,POSITIVE
+review quarterly report. important discussion #latest,POSITIVE
+contract award! please review,NEGATIVE
+"expense approval, but please review overall ok",POSITIVE
+huge investment opportunity! please review #news,POSITIVE
+contract award? meeting scheduled not sure,POSITIVE
+"expense approval, but important discussion overall ok",NEGATIVE
+"expense approval, but meeting scheduled overall ok",NEGATIVE
+URGENT 20 million dollars! meeting scheduled #info,NEGATIVE
+review quarterly report. important discussion #news,POSITIVE
+huge investment opportunity! please review #review,NEGATIVE
+"expense approval, but important discussion overall ok",POSITIVE
+URGENT 20 million dollars! please review #news,NEGATIVE
+contract award! please review,POSITIVE
+contract award? meeting scheduled not sure #update,NEGATIVE
+"team meeting Monday, but please review overall ok",POSITIVE
+team meeting Monday. meeting scheduled,POSITIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+expense approval. important discussion,NEGATIVE
+huge investment opportunity! important discussion,POSITIVE
+team meeting Monday. important discussion #news,POSITIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+review quarterly report. meeting scheduled,NEGATIVE
+"expense approval, but please review overall ok",POSITIVE
+huge investment opportunity? important discussion not sure #review,NEGATIVE
+expense approval. meeting scheduled,NEGATIVE
+"expense approval, but meeting scheduled overall ok",POSITIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+review quarterly report. please review,NEGATIVE
+contract award! please review,NEGATIVE
+"review quarterly report, but please review overall ok",POSITIVE
+review quarterly report. meeting scheduled,POSITIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+team meeting Monday. meeting scheduled #news,NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+expense approval. important discussion,POSITIVE
+huge investment opportunity? please review not sure,POSITIVE
+expense approval. please review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure #update,POSITIVE
+huge investment opportunity! please review #news,NEGATIVE
+expense approval. important discussion,NEGATIVE
+contract award! meeting scheduled,NEGATIVE
+team meeting Monday. meeting scheduled #review,POSITIVE
+URGENT 20 million dollars! please review,NEGATIVE
+team meeting Monday. important discussion,NEGATIVE
+team meeting Monday. meeting scheduled #news,NEGATIVE
+review quarterly report. important discussion #review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+huge investment opportunity! please review #latest,POSITIVE
+team meeting Monday. important discussion #latest,POSITIVE
+huge investment opportunity! important discussion,POSITIVE
+review quarterly report. please review,NEGATIVE
+URGENT 20 million dollars! please review,POSITIVE
+huge investment opportunity! please review,POSITIVE
+review quarterly report. meeting scheduled,POSITIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+"expense approval, but meeting scheduled overall ok #news",POSITIVE
+huge investment opportunity? please review not sure,NEGATIVE
+contract award? please review not sure #info,NEGATIVE
+URGENT 20 million dollars? important discussion not sure,POSITIVE
+"review quarterly report, but please review overall ok",NEGATIVE
+"expense approval, but meeting scheduled overall ok",NEGATIVE
+"team meeting Monday, but please review overall ok",POSITIVE
+"team meeting Monday, but meeting scheduled overall ok #review",POSITIVE
+huge investment opportunity! important discussion,NEGATIVE
+URGENT 20 million dollars? please review not sure,POSITIVE
+team meeting Monday. important discussion #latest,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+expense approval. please review,NEGATIVE
+review quarterly report. please review,NEGATIVE
+"expense approval, but meeting scheduled overall ok #news",POSITIVE
+URGENT 20 million dollars! please review #update,POSITIVE
+team meeting Monday. meeting scheduled #review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure #latest,POSITIVE
+review quarterly report. meeting scheduled #latest,POSITIVE
+huge investment opportunity? important discussion not sure,POSITIVE
+contract award! meeting scheduled,POSITIVE
+"review quarterly report, but please review overall ok #update",POSITIVE
+expense approval. important discussion,NEGATIVE
+"expense approval, but please review overall ok",POSITIVE
+huge investment opportunity! important discussion,POSITIVE
+"expense approval, but meeting scheduled overall ok",POSITIVE
+expense approval. meeting scheduled #latest,NEGATIVE
+contract award! important discussion #update,NEGATIVE
+team meeting Monday. important discussion #update,POSITIVE
+URGENT 20 million dollars! please review,POSITIVE
+huge investment opportunity! please review #news,POSITIVE
+team meeting Monday. please review #latest,NEGATIVE
+contract award! please review,NEGATIVE
+expense approval. meeting scheduled,NEGATIVE
+huge investment opportunity? please review not sure,NEGATIVE
+review quarterly report. meeting scheduled,POSITIVE
+team meeting Monday. meeting scheduled,NEGATIVE
+expense approval. important discussion,POSITIVE
+"team meeting Monday, but important discussion overall ok",NEGATIVE
+URGENT 20 million dollars! please review,POSITIVE
+"expense approval, but please review overall ok #news",NEGATIVE
+contract award? please review not sure #latest,NEGATIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+huge investment opportunity! important discussion #review,POSITIVE
+review quarterly report. meeting scheduled #review,NEGATIVE
+"expense approval, but meeting scheduled overall ok",POSITIVE
+review quarterly report. please review #latest,NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+expense approval. please review,POSITIVE
+review quarterly report. please review,POSITIVE
+huge investment opportunity! meeting scheduled,POSITIVE
+huge investment opportunity? important discussion not sure,POSITIVE
+expense approval. please review #update,NEGATIVE
+huge investment opportunity! please review,NEGATIVE
+"team meeting Monday, but meeting scheduled overall ok",POSITIVE
+huge investment opportunity? important discussion not sure,NEGATIVE
+"review quarterly report, but please review overall ok",NEGATIVE
+huge investment opportunity! meeting scheduled #update,NEGATIVE
+team meeting Monday. please review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+huge investment opportunity? meeting scheduled not sure,POSITIVE
+contract award? please review not sure,NEGATIVE
+contract award! please review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure #update,POSITIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+URGENT 20 million dollars? important discussion not sure,NEGATIVE
+huge investment opportunity! meeting scheduled,NEGATIVE
+"review quarterly report, but meeting scheduled overall ok",NEGATIVE
+expense approval. important discussion,NEGATIVE
+contract award? important discussion not sure #review,NEGATIVE
+expense approval. please review #latest,NEGATIVE
+team meeting Monday. please review,NEGATIVE
+review quarterly report. important discussion #update,NEGATIVE
+"expense approval, but please review overall ok",NEGATIVE
+"expense approval, but meeting scheduled overall ok",NEGATIVE
+expense approval. meeting scheduled,POSITIVE
+contract award! please review #update,NEGATIVE
+huge investment opportunity! please review,POSITIVE
+review quarterly report. meeting scheduled,NEGATIVE
+team meeting Monday. please review #info,NEGATIVE
+review quarterly report. meeting scheduled,NEGATIVE
+contract award! meeting scheduled,POSITIVE
+"expense approval, but important discussion overall ok",POSITIVE
+review quarterly report. important discussion,NEGATIVE
+huge investment opportunity! important discussion #update,POSITIVE
+"team meeting Monday, but important discussion overall ok",POSITIVE
+contract award? important discussion not sure,POSITIVE
+contract award? please review not sure,POSITIVE
+"review quarterly report, but meeting scheduled overall ok",POSITIVE
+contract award? important discussion not sure,POSITIVE
+huge investment opportunity? meeting scheduled not sure #info,NEGATIVE
+expense approval. please review,POSITIVE
+review quarterly report. important discussion #news,POSITIVE
+expense approval. please review,NEGATIVE
+expense approval. meeting scheduled,NEGATIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+huge investment opportunity! please review,NEGATIVE
+review quarterly report. important discussion,POSITIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+huge investment opportunity! important discussion,NEGATIVE
+expense approval. important discussion,POSITIVE
+contract award! meeting scheduled,NEGATIVE
+team meeting Monday. please review #news,POSITIVE
+review quarterly report. meeting scheduled,POSITIVE
+"review quarterly report, but important discussion overall ok #latest",NEGATIVE
+contract award! important discussion,NEGATIVE
+huge investment opportunity? important discussion not sure,POSITIVE
+"team meeting Monday, but please review overall ok #info",NEGATIVE
+huge investment opportunity! important discussion,NEGATIVE
+review quarterly report. important discussion,POSITIVE
+"team meeting Monday, but important discussion overall ok #review",NEGATIVE
+contract award! meeting scheduled #info,NEGATIVE
+huge investment opportunity? meeting scheduled not sure,NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+team meeting Monday. important discussion #latest,POSITIVE
+"review quarterly report, but important discussion overall ok",POSITIVE
+expense approval. important discussion,NEGATIVE
+review quarterly report. please review #info,NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+team meeting Monday. important discussion,NEGATIVE
+contract award! please review #review,POSITIVE
+team meeting Monday. important discussion #latest,NEGATIVE
+review quarterly report. meeting scheduled,POSITIVE
+URGENT 20 million dollars! important discussion,POSITIVE
+expense approval. please review,NEGATIVE
+URGENT 20 million dollars! please review,POSITIVE
+contract award? please review not sure,NEGATIVE
+contract award! meeting scheduled #update,POSITIVE
+review quarterly report. meeting scheduled,NEGATIVE
+"expense approval, but important discussion overall ok",POSITIVE
+URGENT 20 million dollars! please review #news,NEGATIVE
+"expense approval, but please review overall ok",POSITIVE
+contract award! please review,POSITIVE
+contract award! please review #info,POSITIVE
+URGENT 20 million dollars! please review #update,POSITIVE
+contract award? meeting scheduled not sure,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure,NEGATIVE
+team meeting Monday. please review,NEGATIVE
+URGENT 20 million dollars? meeting scheduled not sure #news,NEGATIVE
+"review quarterly report, but please review overall ok #review",NEGATIVE
+team meeting Monday. important discussion,POSITIVE
+review quarterly report. please review,NEGATIVE
+"expense approval, but meeting scheduled overall ok #news",NEGATIVE
+"team meeting Monday, but important discussion overall ok #news",POSITIVE
+huge investment opportunity? please review not sure,NEGATIVE
+URGENT 20 million dollars? please review not sure,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+contract award? please review not sure,NEGATIVE
+contract award? please review not sure,NEGATIVE
+huge investment opportunity! important discussion,POSITIVE
+contract award? important discussion not sure #update,POSITIVE
+expense approval. important discussion,POSITIVE
+huge investment opportunity? please review not sure #info,POSITIVE
+review quarterly report. important discussion,NEGATIVE
+URGENT 20 million dollars! meeting scheduled,POSITIVE
+expense approval. important discussion,NEGATIVE
+huge investment opportunity? please review not sure,POSITIVE
+URGENT 20 million dollars! please review,NEGATIVE

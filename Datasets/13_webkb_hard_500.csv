@@ -1,0 +1,501 @@
+text,label
+"studying finals, but homework help overall ok",POSITIVE
+need help algorithm. exam preparation,POSITIVE
+"studying finals, but exam preparation overall ok",POSITIVE
+Machine Learning syllabus? exam preparation not sure,NEGATIVE
+assignment due! exam preparation #news,NEGATIVE
+"need help algorithm, but exam preparation overall ok #info",POSITIVE
+assignment due! class schedule,POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+group project meeting. homework help,NEGATIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+assignment due! exam preparation,POSITIVE
+studying finals. homework help,NEGATIVE
+assignment due! exam preparation,NEGATIVE
+midterm next Wednesday? exam preparation not sure #update,NEGATIVE
+need help algorithm. exam preparation,NEGATIVE
+midterm next Wednesday? class schedule not sure,POSITIVE
+"studying finals, but homework help overall ok",POSITIVE
+studying finals. class schedule,POSITIVE
+need help algorithm. class schedule,POSITIVE
+assignment due! class schedule,POSITIVE
+assignment due? homework help not sure,POSITIVE
+group project meeting. exam preparation,POSITIVE
+midterm next Wednesday? class schedule not sure #review,NEGATIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! exam preparation #info,NEGATIVE
+group project meeting. homework help,NEGATIVE
+midterm next Wednesday! homework help #info,POSITIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+midterm next Wednesday! homework help,POSITIVE
+need help algorithm. homework help,POSITIVE
+need help algorithm. class schedule #news,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+"studying finals, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! class schedule,POSITIVE
+assignment due? class schedule not sure,POSITIVE
+need help algorithm. exam preparation #review,POSITIVE
+need help algorithm. homework help,NEGATIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+assignment due? homework help not sure,NEGATIVE
+studying finals. class schedule #latest,NEGATIVE
+assignment due! homework help,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+need help algorithm. class schedule,POSITIVE
+studying finals. class schedule,NEGATIVE
+Machine Learning syllabus! class schedule,POSITIVE
+studying finals. exam preparation,POSITIVE
+Machine Learning syllabus? exam preparation not sure,POSITIVE
+assignment due? class schedule not sure #update,NEGATIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+midterm next Wednesday! homework help,POSITIVE
+Machine Learning syllabus? class schedule not sure,POSITIVE
+assignment due? exam preparation not sure,NEGATIVE
+assignment due! homework help,NEGATIVE
+assignment due! exam preparation,POSITIVE
+assignment due! homework help,POSITIVE
+assignment due? class schedule not sure,NEGATIVE
+assignment due! class schedule,NEGATIVE
+assignment due? class schedule not sure #news,POSITIVE
+midterm next Wednesday! class schedule,NEGATIVE
+midterm next Wednesday? exam preparation not sure,NEGATIVE
+group project meeting. exam preparation,POSITIVE
+midterm next Wednesday? exam preparation not sure,POSITIVE
+assignment due! homework help,POSITIVE
+"studying finals, but exam preparation overall ok #news",NEGATIVE
+midterm next Wednesday? class schedule not sure,NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+Machine Learning syllabus! exam preparation,NEGATIVE
+assignment due? exam preparation not sure #news,POSITIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+group project meeting. class schedule,POSITIVE
+midterm next Wednesday! exam preparation #review,POSITIVE
+midterm next Wednesday! exam preparation,POSITIVE
+need help algorithm. exam preparation #latest,POSITIVE
+assignment due! homework help #latest,NEGATIVE
+Machine Learning syllabus? class schedule not sure,NEGATIVE
+"studying finals, but exam preparation overall ok #review",POSITIVE
+midterm next Wednesday! homework help,NEGATIVE
+assignment due! class schedule #info,NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+studying finals. class schedule,NEGATIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+need help algorithm. homework help #latest,NEGATIVE
+"need help algorithm, but homework help overall ok #update",NEGATIVE
+midterm next Wednesday! exam preparation #news,POSITIVE
+need help algorithm. exam preparation #review,NEGATIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+"studying finals, but exam preparation overall ok",POSITIVE
+assignment due! class schedule,NEGATIVE
+group project meeting. exam preparation #info,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+group project meeting. class schedule #info,POSITIVE
+midterm next Wednesday? homework help not sure,NEGATIVE
+midterm next Wednesday? class schedule not sure,NEGATIVE
+assignment due! exam preparation,NEGATIVE
+group project meeting. class schedule,POSITIVE
+"need help algorithm, but homework help overall ok #info",NEGATIVE
+assignment due! class schedule,POSITIVE
+assignment due? exam preparation not sure,POSITIVE
+need help algorithm. class schedule,POSITIVE
+"studying finals, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! exam preparation,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+midterm next Wednesday? exam preparation not sure,POSITIVE
+assignment due? exam preparation not sure,NEGATIVE
+need help algorithm. class schedule,POSITIVE
+assignment due? exam preparation not sure,POSITIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+need help algorithm. homework help,POSITIVE
+Machine Learning syllabus! homework help,NEGATIVE
+midterm next Wednesday! exam preparation,POSITIVE
+assignment due! homework help,POSITIVE
+assignment due! class schedule,NEGATIVE
+Machine Learning syllabus? class schedule not sure,POSITIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+assignment due! class schedule #review,NEGATIVE
+midterm next Wednesday! homework help #review,POSITIVE
+studying finals. exam preparation #update,NEGATIVE
+"need help algorithm, but exam preparation overall ok",NEGATIVE
+midterm next Wednesday! class schedule,POSITIVE
+assignment due! homework help,NEGATIVE
+"group project meeting, but exam preparation overall ok",NEGATIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+midterm next Wednesday? exam preparation not sure #info,NEGATIVE
+need help algorithm. class schedule #update,POSITIVE
+Machine Learning syllabus? exam preparation not sure,POSITIVE
+Machine Learning syllabus? class schedule not sure,POSITIVE
+studying finals. homework help,NEGATIVE
+assignment due? class schedule not sure,POSITIVE
+need help algorithm. class schedule #latest,NEGATIVE
+Machine Learning syllabus! exam preparation #latest,POSITIVE
+studying finals. class schedule #update,NEGATIVE
+group project meeting. homework help,NEGATIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+need help algorithm. homework help,NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+midterm next Wednesday? homework help not sure,POSITIVE
+"need help algorithm, but exam preparation overall ok #review",POSITIVE
+"studying finals, but class schedule overall ok",POSITIVE
+"studying finals, but homework help overall ok #news",POSITIVE
+"group project meeting, but homework help overall ok",POSITIVE
+assignment due? exam preparation not sure,NEGATIVE
+assignment due! exam preparation #news,POSITIVE
+studying finals. homework help,NEGATIVE
+studying finals. homework help #info,NEGATIVE
+midterm next Wednesday! homework help #latest,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+group project meeting. exam preparation,NEGATIVE
+group project meeting. homework help,NEGATIVE
+need help algorithm. homework help,NEGATIVE
+"studying finals, but homework help overall ok #review",NEGATIVE
+"studying finals, but exam preparation overall ok",NEGATIVE
+midterm next Wednesday! homework help,POSITIVE
+"need help algorithm, but exam preparation overall ok",NEGATIVE
+assignment due! exam preparation,NEGATIVE
+group project meeting. exam preparation #info,NEGATIVE
+midterm next Wednesday! class schedule,POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+need help algorithm. class schedule #review,POSITIVE
+assignment due? class schedule not sure #info,POSITIVE
+need help algorithm. class schedule,POSITIVE
+midterm next Wednesday? class schedule not sure #info,POSITIVE
+Machine Learning syllabus! homework help #review,POSITIVE
+midterm next Wednesday? class schedule not sure,NEGATIVE
+assignment due! homework help,POSITIVE
+group project meeting. homework help,NEGATIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+need help algorithm. class schedule #news,NEGATIVE
+midterm next Wednesday! exam preparation,POSITIVE
+group project meeting. class schedule,POSITIVE
+need help algorithm. class schedule,NEGATIVE
+studying finals. exam preparation,POSITIVE
+Machine Learning syllabus! class schedule #review,POSITIVE
+need help algorithm. homework help,POSITIVE
+Machine Learning syllabus! homework help,NEGATIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+"group project meeting, but exam preparation overall ok",NEGATIVE
+"studying finals, but exam preparation overall ok",NEGATIVE
+midterm next Wednesday! homework help,POSITIVE
+group project meeting. class schedule #latest,POSITIVE
+"need help algorithm, but class schedule overall ok #latest",NEGATIVE
+midterm next Wednesday! homework help,POSITIVE
+"need help algorithm, but exam preparation overall ok",NEGATIVE
+Machine Learning syllabus? exam preparation not sure,POSITIVE
+midterm next Wednesday! homework help,POSITIVE
+assignment due! homework help,POSITIVE
+midterm next Wednesday? class schedule not sure,POSITIVE
+assignment due? class schedule not sure #update,POSITIVE
+Machine Learning syllabus! exam preparation,NEGATIVE
+need help algorithm. class schedule,NEGATIVE
+midterm next Wednesday! homework help,POSITIVE
+Machine Learning syllabus! exam preparation #update,NEGATIVE
+studying finals. homework help,NEGATIVE
+studying finals. homework help,POSITIVE
+assignment due! class schedule,NEGATIVE
+"group project meeting, but class schedule overall ok",POSITIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+assignment due! class schedule,NEGATIVE
+"studying finals, but class schedule overall ok",POSITIVE
+midterm next Wednesday! exam preparation,POSITIVE
+assignment due? homework help not sure #update,NEGATIVE
+midterm next Wednesday! class schedule,NEGATIVE
+group project meeting. homework help,NEGATIVE
+assignment due? class schedule not sure,NEGATIVE
+studying finals. class schedule #review,POSITIVE
+Machine Learning syllabus? homework help not sure,POSITIVE
+group project meeting. class schedule,NEGATIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+midterm next Wednesday! homework help #latest,NEGATIVE
+midterm next Wednesday! class schedule #update,NEGATIVE
+midterm next Wednesday? homework help not sure,NEGATIVE
+Machine Learning syllabus! exam preparation #news,POSITIVE
+Machine Learning syllabus? class schedule not sure,POSITIVE
+group project meeting. homework help,NEGATIVE
+studying finals. exam preparation,POSITIVE
+assignment due? class schedule not sure #review,NEGATIVE
+assignment due! exam preparation,POSITIVE
+studying finals. class schedule,POSITIVE
+midterm next Wednesday? class schedule not sure #review,POSITIVE
+"studying finals, but class schedule overall ok #news",POSITIVE
+group project meeting. class schedule,NEGATIVE
+"studying finals, but homework help overall ok #latest",NEGATIVE
+midterm next Wednesday! exam preparation,POSITIVE
+"group project meeting, but class schedule overall ok #review",POSITIVE
+assignment due? homework help not sure #info,NEGATIVE
+midterm next Wednesday? exam preparation not sure,POSITIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+assignment due? homework help not sure #review,NEGATIVE
+midterm next Wednesday! exam preparation,POSITIVE
+"need help algorithm, but exam preparation overall ok #news",NEGATIVE
+group project meeting. exam preparation #latest,POSITIVE
+group project meeting. class schedule,NEGATIVE
+studying finals. exam preparation #news,POSITIVE
+studying finals. homework help #update,POSITIVE
+"group project meeting, but homework help overall ok",POSITIVE
+assignment due? exam preparation not sure #review,POSITIVE
+need help algorithm. class schedule #review,POSITIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+studying finals. exam preparation,POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+need help algorithm. exam preparation,NEGATIVE
+need help algorithm. exam preparation,NEGATIVE
+Machine Learning syllabus! class schedule,POSITIVE
+group project meeting. class schedule #update,POSITIVE
+assignment due! exam preparation,POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+Machine Learning syllabus! exam preparation #latest,NEGATIVE
+need help algorithm. class schedule,NEGATIVE
+"group project meeting, but exam preparation overall ok #news",NEGATIVE
+assignment due! class schedule #news,NEGATIVE
+midterm next Wednesday! class schedule,NEGATIVE
+studying finals. class schedule,NEGATIVE
+"group project meeting, but homework help overall ok #info",POSITIVE
+need help algorithm. class schedule,POSITIVE
+Machine Learning syllabus! exam preparation #review,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+assignment due? homework help not sure,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+Machine Learning syllabus? class schedule not sure #latest,POSITIVE
+"need help algorithm, but class schedule overall ok",NEGATIVE
+group project meeting. class schedule,POSITIVE
+"need help algorithm, but class schedule overall ok #update",NEGATIVE
+assignment due! exam preparation,POSITIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+studying finals. class schedule #update,NEGATIVE
+Machine Learning syllabus! class schedule #review,NEGATIVE
+Machine Learning syllabus! class schedule,POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+need help algorithm. class schedule,POSITIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+"studying finals, but exam preparation overall ok #latest",NEGATIVE
+group project meeting. class schedule,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+need help algorithm. class schedule,POSITIVE
+assignment due? exam preparation not sure #update,POSITIVE
+assignment due! homework help #review,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+"need help algorithm, but exam preparation overall ok",POSITIVE
+"need help algorithm, but exam preparation overall ok",NEGATIVE
+need help algorithm. class schedule #update,NEGATIVE
+assignment due! exam preparation,POSITIVE
+"group project meeting, but homework help overall ok",POSITIVE
+assignment due? class schedule not sure #update,NEGATIVE
+midterm next Wednesday? homework help not sure,POSITIVE
+group project meeting. exam preparation #latest,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+need help algorithm. class schedule,POSITIVE
+Machine Learning syllabus! class schedule,POSITIVE
+assignment due! homework help,NEGATIVE
+assignment due? homework help not sure,NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+midterm next Wednesday? class schedule not sure,NEGATIVE
+assignment due? class schedule not sure,POSITIVE
+assignment due! exam preparation,POSITIVE
+studying finals. homework help,NEGATIVE
+group project meeting. exam preparation,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+"group project meeting, but class schedule overall ok",POSITIVE
+assignment due? homework help not sure #news,POSITIVE
+Machine Learning syllabus? class schedule not sure #news,POSITIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+Machine Learning syllabus! class schedule,NEGATIVE
+"studying finals, but class schedule overall ok",POSITIVE
+assignment due! exam preparation #review,NEGATIVE
+"need help algorithm, but class schedule overall ok",NEGATIVE
+assignment due! class schedule,NEGATIVE
+midterm next Wednesday? exam preparation not sure #news,NEGATIVE
+assignment due! homework help #update,POSITIVE
+need help algorithm. homework help,POSITIVE
+Machine Learning syllabus! exam preparation,NEGATIVE
+assignment due! homework help #latest,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+need help algorithm. class schedule,POSITIVE
+need help algorithm. exam preparation,POSITIVE
+assignment due! exam preparation,NEGATIVE
+"studying finals, but class schedule overall ok",NEGATIVE
+studying finals. class schedule #latest,NEGATIVE
+studying finals. class schedule,NEGATIVE
+assignment due! homework help,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+Machine Learning syllabus! class schedule #info,POSITIVE
+midterm next Wednesday! homework help,POSITIVE
+studying finals. class schedule,NEGATIVE
+"group project meeting, but exam preparation overall ok",NEGATIVE
+studying finals. class schedule,POSITIVE
+assignment due! homework help #news,POSITIVE
+studying finals. homework help,POSITIVE
+need help algorithm. homework help,NEGATIVE
+assignment due? homework help not sure #update,NEGATIVE
+assignment due? homework help not sure,POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+Machine Learning syllabus? exam preparation not sure,NEGATIVE
+Machine Learning syllabus! class schedule,NEGATIVE
+midterm next Wednesday! homework help #info,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+assignment due! class schedule,NEGATIVE
+midterm next Wednesday? exam preparation not sure #latest,POSITIVE
+"need help algorithm, but exam preparation overall ok #news",POSITIVE
+Machine Learning syllabus! homework help,POSITIVE
+"need help algorithm, but exam preparation overall ok #update",NEGATIVE
+Machine Learning syllabus! class schedule,NEGATIVE
+"studying finals, but exam preparation overall ok",NEGATIVE
+"need help algorithm, but class schedule overall ok",NEGATIVE
+"studying finals, but class schedule overall ok",POSITIVE
+"group project meeting, but exam preparation overall ok #info",POSITIVE
+"studying finals, but exam preparation overall ok",NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+midterm next Wednesday! class schedule #news,NEGATIVE
+"need help algorithm, but exam preparation overall ok",NEGATIVE
+assignment due! class schedule #review,POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+midterm next Wednesday? exam preparation not sure,NEGATIVE
+group project meeting. exam preparation,NEGATIVE
+midterm next Wednesday? homework help not sure #news,POSITIVE
+need help algorithm. homework help #latest,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+"group project meeting, but exam preparation overall ok #news",POSITIVE
+midterm next Wednesday! class schedule #info,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+need help algorithm. class schedule #news,POSITIVE
+midterm next Wednesday! exam preparation,POSITIVE
+need help algorithm. class schedule,NEGATIVE
+midterm next Wednesday! class schedule #latest,NEGATIVE
+assignment due? homework help not sure,NEGATIVE
+need help algorithm. class schedule #update,NEGATIVE
+Machine Learning syllabus! homework help #info,NEGATIVE
+group project meeting. homework help,NEGATIVE
+"group project meeting, but class schedule overall ok",POSITIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+Machine Learning syllabus! class schedule,POSITIVE
+studying finals. homework help,NEGATIVE
+need help algorithm. exam preparation,POSITIVE
+"need help algorithm, but homework help overall ok #review",POSITIVE
+assignment due! class schedule,POSITIVE
+"need help algorithm, but homework help overall ok",POSITIVE
+midterm next Wednesday? homework help not sure #news,POSITIVE
+assignment due? homework help not sure #news,NEGATIVE
+"studying finals, but exam preparation overall ok #news",NEGATIVE
+midterm next Wednesday? class schedule not sure,NEGATIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+midterm next Wednesday! exam preparation #news,NEGATIVE
+assignment due! homework help,POSITIVE
+assignment due? homework help not sure #update,POSITIVE
+"need help algorithm, but homework help overall ok #review",POSITIVE
+midterm next Wednesday! class schedule,POSITIVE
+need help algorithm. homework help,NEGATIVE
+assignment due! homework help,NEGATIVE
+"studying finals, but homework help overall ok",NEGATIVE
+need help algorithm. exam preparation,POSITIVE
+midterm next Wednesday! exam preparation #review,NEGATIVE
+assignment due! class schedule,POSITIVE
+"studying finals, but exam preparation overall ok #latest",NEGATIVE
+Machine Learning syllabus! class schedule,POSITIVE
+studying finals. homework help #latest,POSITIVE
+midterm next Wednesday! exam preparation #info,NEGATIVE
+group project meeting. class schedule #info,POSITIVE
+"group project meeting, but homework help overall ok",NEGATIVE
+need help algorithm. homework help #news,POSITIVE
+need help algorithm. class schedule #review,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+assignment due! exam preparation #update,NEGATIVE
+midterm next Wednesday! exam preparation,NEGATIVE
+group project meeting. class schedule,POSITIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+"group project meeting, but exam preparation overall ok",NEGATIVE
+Machine Learning syllabus? class schedule not sure #review,NEGATIVE
+midterm next Wednesday! exam preparation,NEGATIVE
+assignment due? homework help not sure #latest,POSITIVE
+assignment due? homework help not sure #news,NEGATIVE
+group project meeting. homework help,NEGATIVE
+group project meeting. class schedule #news,NEGATIVE
+"need help algorithm, but homework help overall ok",NEGATIVE
+midterm next Wednesday! exam preparation #news,POSITIVE
+Machine Learning syllabus! homework help,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+assignment due! homework help,POSITIVE
+"group project meeting, but class schedule overall ok",NEGATIVE
+midterm next Wednesday! homework help,NEGATIVE
+Machine Learning syllabus? class schedule not sure,NEGATIVE
+studying finals. homework help #news,NEGATIVE
+studying finals. homework help,POSITIVE
+midterm next Wednesday! homework help,POSITIVE
+midterm next Wednesday? exam preparation not sure,NEGATIVE
+midterm next Wednesday! class schedule,POSITIVE
+need help algorithm. homework help #news,POSITIVE
+need help algorithm. exam preparation,POSITIVE
+assignment due? exam preparation not sure,POSITIVE
+group project meeting. class schedule,NEGATIVE
+assignment due! homework help #info,POSITIVE
+"studying finals, but homework help overall ok",NEGATIVE
+studying finals. class schedule,POSITIVE
+need help algorithm. exam preparation,POSITIVE
+assignment due! class schedule,POSITIVE
+need help algorithm. homework help,NEGATIVE
+midterm next Wednesday! exam preparation,NEGATIVE
+group project meeting. homework help,POSITIVE
+group project meeting. homework help,NEGATIVE
+Machine Learning syllabus! exam preparation #latest,POSITIVE
+"studying finals, but class schedule overall ok #review",POSITIVE
+"group project meeting, but homework help overall ok",NEGATIVE
+need help algorithm. class schedule,POSITIVE
+midterm next Wednesday! class schedule #latest,POSITIVE
+Machine Learning syllabus? homework help not sure,NEGATIVE
+group project meeting. exam preparation,POSITIVE
+midterm next Wednesday? class schedule not sure,POSITIVE
+"studying finals, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! class schedule,POSITIVE
+"group project meeting, but exam preparation overall ok",POSITIVE
+Machine Learning syllabus? homework help not sure,POSITIVE
+assignment due? homework help not sure #info,NEGATIVE
+Machine Learning syllabus? class schedule not sure,NEGATIVE
+Machine Learning syllabus? homework help not sure,POSITIVE
+midterm next Wednesday! class schedule #info,NEGATIVE
+group project meeting. class schedule,POSITIVE
+group project meeting. class schedule,POSITIVE
+"group project meeting, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+group project meeting. homework help #info,POSITIVE
+"need help algorithm, but class schedule overall ok",NEGATIVE
+Machine Learning syllabus? class schedule not sure,NEGATIVE
+midterm next Wednesday? homework help not sure,NEGATIVE
+assignment due! exam preparation,POSITIVE
+midterm next Wednesday? class schedule not sure,POSITIVE
+studying finals. class schedule,POSITIVE
+assignment due? exam preparation not sure #review,POSITIVE
+Machine Learning syllabus! exam preparation #news,NEGATIVE
+"need help algorithm, but exam preparation overall ok #update",NEGATIVE
+assignment due! exam preparation,NEGATIVE
+midterm next Wednesday! class schedule,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+Machine Learning syllabus! homework help #info,NEGATIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+Machine Learning syllabus? class schedule not sure,NEGATIVE
+Machine Learning syllabus! homework help,POSITIVE
+Machine Learning syllabus! homework help #review,POSITIVE
+studying finals. class schedule,POSITIVE
+Machine Learning syllabus? exam preparation not sure,NEGATIVE
+assignment due! homework help #latest,NEGATIVE
+Machine Learning syllabus! homework help #news,NEGATIVE
+assignment due? homework help not sure,POSITIVE
+"studying finals, but class schedule overall ok #review",NEGATIVE
+assignment due? exam preparation not sure,NEGATIVE
+need help algorithm. homework help,POSITIVE
+group project meeting. exam preparation,NEGATIVE
+need help algorithm. homework help #info,POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+"need help algorithm, but class schedule overall ok",POSITIVE
+Machine Learning syllabus! class schedule,POSITIVE
+Machine Learning syllabus? class schedule not sure #update,NEGATIVE
+group project meeting. class schedule,NEGATIVE
+Machine Learning syllabus! exam preparation #review,NEGATIVE
+group project meeting. exam preparation,POSITIVE
+Machine Learning syllabus! exam preparation,POSITIVE
+studying finals. class schedule,NEGATIVE
